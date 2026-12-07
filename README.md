@@ -1,6 +1,15 @@
 <table>
 <thead><tr><th>数据集名称</th><th>详情介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>无人机视角航拍海面水面水母检测数据集VOC+YOLO格式1679张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wbA==">下载</a></td></tr>
+<tr><td>无人机视角航拍河道水面垃圾检测数据集VOC+YOLO格式7453张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wag==">下载</a></td></tr>
+<tr><td>无人机视角河道说明塑料垃圾检测数据集VOC+YOLO格式897张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wZw==">下载</a></td></tr>
+<tr><td>无人机视角河道周边和水面垃圾检测数据集VOC+YOLO格式2170张9类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkpxyaA==">下载</a></td></tr>
+<tr><td>无人机视角航拍城市交通违规停放车辆检测数据集VOC+YOLO格式3263张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpttaQ==">下载</a></td></tr>
+<tr><td>无人机视角矿山矿区人员车辆头盔反光衣检测数据集VOC+YOLO格式673张6类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpZtaQ==">下载</a></td></tr>
+<tr><td>无人机视角航拍矿山矿区施工场景工程机械检测数据集VOC+YOLO格式797张8类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpZtaA==">下载</a></td></tr>
+<tr><td>无人机视角航拍街道街摊贩占道经营检测数据集VOC+YOLO格式1868张1类别有增强</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZhtbA==">下载</a></td></tr>
+<tr><td>无人机视角人员跌倒户外救援检测人员与摔倒检测数据集VOC+YOLO格式1960张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZhpZQ==">下载</a></td></tr>
 <tr><td>无人机视角低空拍摄甜菜苗与杂草检测数据集VOC+YOLO格式4306张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmJ9ubA==">下载</a></td></tr>
 <tr><td>无人机视角航拍大型露天矿场和工业采石场的汽车和工程车检测数据集VOC+YOLO格式244张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmJ1vaA==">下载</a></td></tr>
 <tr><td>无人机视角航拍农用玉米地雄穗玉米穗检测数据集VOC+YOLO格式1979张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmJxwZA==">下载</a></td></tr>
