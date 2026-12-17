@@ -1,6 +1,11 @@
 <table>
 <thead><tr><th>数据集名称</th><th>详情介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>无人机视角海面水面油污区域识别分割数据集labelme格式252张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYm5lxZQ==">下载</a></td></tr>
+<tr><td>无人机视角航拍农村和工业土地混合垃圾瓦砾和矿物碎片检测数据集VOC+YOLO格式292张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYm5ZqZA==">下载</a></td></tr>
+<tr><td>无人机视角航拍遥感图像屋顶附属设施空调热水器太阳能光伏板检测数据集VOC+YOLO格式642张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhxZg==">下载</a></td></tr>
+<tr><td>无人机视角航拍可见光与红外屋顶缺陷检测数据集VOC+YOLO格式2139张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJhwaw==">下载</a></td></tr>
+<tr><td>无人机视角建筑外墙壁立面缺陷检测数据集VOC+YOLO格式236张7类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXlJZrZg==">下载</a></td></tr>
 <tr><td>无人机视角航拍海面水面水母检测数据集VOC+YOLO格式1679张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wbA==">下载</a></td></tr>
 <tr><td>无人机视角航拍河道水面垃圾检测数据集VOC+YOLO格式7453张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wag==">下载</a></td></tr>
 <tr><td>无人机视角河道说明塑料垃圾检测数据集VOC+YOLO格式897张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wZw==">下载</a></td></tr>
